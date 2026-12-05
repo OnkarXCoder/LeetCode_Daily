@@ -490,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0392-is-subsequence) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0696-count-binary-substrings](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0696-count-binary-substrings) |
+| [0876-middle-of-the-linked-list](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0876-middle-of-the-linked-list) |
 | [0917-reverse-only-letters](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0917-reverse-only-letters) |
 | [0925-long-pressed-name](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0925-long-pressed-name) |
 | [0977-squares-of-a-sorted-array](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0977-squares-of-a-sorted-array) |
@@ -538,6 +539,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0705-design-hashset](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0705-design-hashset) |
 | [0706-design-hashmap](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0706-design-hashmap) |
 | [0707-design-linked-list](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0707-design-linked-list) |
+| [0876-middle-of-the-linked-list](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0876-middle-of-the-linked-list) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
