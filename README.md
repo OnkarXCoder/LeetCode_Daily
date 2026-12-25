@@ -295,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0628-maximum-product-of-three-numbers) |
+| [0672-bulb-switcher-ii](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0672-bulb-switcher-ii) |
 | [0836-rectangle-overlap](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0836-rectangle-overlap) |
 | [0877-stone-game](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/1025-divisor-game) |
@@ -484,6 +485,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0318-maximum-product-of-word-lengths](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0318-maximum-product-of-word-lengths) |
 | [0389-find-the-difference](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0389-find-the-difference) |
 | [0461-hamming-distance](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0461-hamming-distance) |
+| [0672-bulb-switcher-ii](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0672-bulb-switcher-ii) |
 | [1009-complement-of-base-10-integer](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/1009-complement-of-base-10-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1684-count-the-number-of-consistent-strings](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/1684-count-the-number-of-consistent-strings) |
@@ -725,6 +727,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0129-sum-root-to-leaf-numbers](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0144-binary-tree-preorder-traversal](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0144-binary-tree-preorder-traversal) |
 | [0572-subtree-of-another-tree](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0572-subtree-of-another-tree) |
+| [0672-bulb-switcher-ii](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0672-bulb-switcher-ii) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0783-minimum-distance-between-bst-nodes) |
 | [0938-range-sum-of-bst](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0938-range-sum-of-bst) |
 ## Binary Search Tree
@@ -753,6 +756,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0672-bulb-switcher-ii](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0672-bulb-switcher-ii) |
 | [0783-minimum-distance-between-bst-nodes](https://github.com/OnkarXCoder/LeetCode_Daily/tree/master/0783-minimum-distance-between-bst-nodes) |
 ## Prefix Sum
 |  |
